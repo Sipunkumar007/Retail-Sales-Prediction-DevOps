@@ -72,35 +72,35 @@ A Python-based retail project that analyses sales data and predicts sales amount
 
 # Project Structure
 
-Retail_Intelligence_Sales_Prediction_System/
-│
-├── api/
-│   └── main.py
-│
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── src/
-│   ├── analytics.py
-│   └── data_processing.py
-│
-├── .streamlit/
-│   └── config.toml
-│
-├── app.py
-├── train_model.py
-├── check_dataset.py
-├── sales_model.pkl
-├── Retail_Dataset_Rupees_4000_Clean.csv
-├── Dockerfile
-├── requirements.txt
-├── .gitignore
-├── PROJECT_ARCHITECTURE.md
-├── PROJECT_GUIDE.md
-├── PROJECT_REPORT_TEMPLATE.md
-└── PROJECT_SUMMARY.md
+    Retail_Intelligence_Sales_Prediction_System/
+    │
+    ├── api/
+    │   └── main.py
+    │
+    ├── frontend/
+    │   ├── index.html
+    │   ├── style.css
+    │   └── script.js
+    │
+    ├── src/
+    │   ├── analytics.py
+    │   └── data_processing.py
+    │
+    ├── .streamlit/
+    │   └── config.toml
+    │
+    ├── app.py
+    ├── train_model.py
+    ├── check_dataset.py
+    ├── sales_model.pkl
+    ├── Retail_Dataset_Rupees_4000_Clean.csv
+    ├── Dockerfile
+    ├── requirements.txt
+    ├── .gitignore
+    ├── PROJECT_ARCHITECTURE.md
+    ├── PROJECT_GUIDE.md
+    ├── PROJECT_REPORT_TEMPLATE.md
+    └── PROJECT_SUMMARY.md
 
 # Installation
 

@@ -1,83 +1,163 @@
-# Retail Intelligence and Sales Performance Analytics
+## Retail Intelligence and Sales Prediction System
 
-## 1. Introduction
+# Introduction
 
-Retail organisations generate large volumes of transaction data. Raw records alone do not provide managers with a clear view of performance. This project uses Python and Streamlit to transform retail transaction data into an interactive decision-support dashboard.
+This project is developed to analyse retail sales data and predict sales amounts using Python, Machine Learning and web technologies.
 
-## 2. Problem Statement
+# Problem Statement
 
-The business requires a simple system to monitor sales performance, identify leading products and locations, compare channels and promotions, detect operational exceptions and review data quality.
+Retail businesses need a simple system to analyse sales, understand business performance and estimate sales amounts.
 
-## 3. Objectives
+# Project Objectives
 
-- Analyse sales trends and key performance indicators.
-- Compare product categories, regions and stores.
-- Evaluate promotion and sales-channel performance.
-- identify possible inventory and audit exceptions.
-- Build an interactive dashboard for management use.
-- Allow filtered data and summary reports to be downloaded.
+- Analyse retail sales data.
+- Clean and prepare the dataset.
+- Create a sales analytics dashboard.
+- Develop a Machine Learning model.
+- Build a web-based prediction system.
+- Run the API using Docker.
+- Manage the project using Git and GitHub.
 
-## 4. Dataset Description
+# Dataset Description
 
-Describe the number of records, period covered and important columns such as transaction ID, sale date, store, region, product category, units sold, price, discount, sales amount, promotion, channel, inventory and audit remark.
+- Dataset format: CSV.
+- Total records: 4,000.
+- Total columns: 17.
+- Contains sales dates, stores, regions, products, prices, discounts, sales amounts, promotions and inventory details.
 
-## 5. Methodology
+# Technologies Used
 
-### 5.1 Data Collection
+- Python
+- Pandas and NumPy
+- Matplotlib and Plotly
+- Scikit-learn
+- Streamlit
+- FastAPI
+- HTML, CSS and JavaScript
+- Docker
+- Git and GitHub
+- VS Code
 
-The project uses a structured CSV retail transaction dataset.
+# Project Development
 
-### 5.2 Data Cleaning
+  1. # Project Setup
 
-The application validates required columns, converts dates and numeric fields, removes duplicates, excludes invalid critical records and creates derived analytical fields.
+    - Created the project folder and file structure.
+    - Set up the Python environment in VS Code.
+    - Installed the required Python libraries.
 
-### 5.3 Exploratory Analysis
+  2. # Data Processing
 
-The analysis covers trends, categories, regions, stores, promotions, channels, payment methods, holidays, inventory and audit remarks.
+    - Loaded the CSV dataset.
+    - Checked missing and duplicate values.
+    - Converted date and numeric columns.
+    - Removed invalid records.
+    - Created additional analytical columns.
 
-### 5.4 Dashboard Development
+  3. # Exploratory Data Analysis (EDA)
 
-Streamlit provides filters, KPI cards, interactive charts, business insights, quality indicators and download options.
+    - Studied the dataset.
+    - Checked data distributions.
+    - Analysed sales trends.
+    - Compared product categories and regions.
+    - Used charts to understand the data.
 
-## 6. Key Performance Indicators
+  4. # Sales Analytics Dashboard
 
-Include and explain:
+  Developed an interactive dashboard using Streamlit.
 
-- Total revenue
-- Number of transactions
-- Units sold
-- Average order value
-- Average discount
-- Previous-period percentage change
+  Main features:
 
-## 7. Major Findings
+    - Sales KPI cards.
+    - Revenue trends.
+    - Product and regional analysis.
+    - Store performance.
+    - Promotion and sales-channel analysis.
+    - Business insights.
+    - Data quality information.
+    - Filters and data download options.
 
-Insert findings generated from your final dashboard selection. Use exact figures and screenshots.
+  5. # Machine Learning Model
 
-## 8. Business Recommendations
+    - Selected Sales Amount as the prediction target.
+    - Prepared input features.
+    - Used data preprocessing pipelines.
+    - Applied the Random Forest Regressor.
+    - Trained and evaluated the model.
+    - Saved the trained model as "sales_model.pkl".
 
-Examples:
+  6. # Backend Development
 
-- Protect inventory availability for high-demand categories.
-- Investigate stores with high audit-attention rates.
-- Review promotions with low transaction value or weak revenue contribution.
-- Strengthen high-performing channels while improving underperforming regions.
-- Add product cost and customer information for deeper decision-making.
+    - Created a backend using FastAPI.
+    - Loaded the trained ML model.
+    - Created the "/predict" endpoint.
+    - Added input validation.
+    - Tested the API using Swagger UI.
+    - Confirmed successful prediction responses.
 
-## 9. Limitations
+  7. # Frontend Development
 
-State that profit, customer retention and causal promotion impact cannot be measured from the available dataset.
+   - Created the webpage using HTML.
+   - Designed the interface using CSS.
+   - Added JavaScript for form handling.
+   - Connected the frontend with the FastAPI backend.
+   - Displayed predicted sales amounts on the webpage.
 
-## 10. Future Scope
+  8. # Docker
 
-- SQL database integration
-- Automated data refresh
-- Sales forecasting
-- Customer segmentation
-- Profit and margin analysis
-- Role-based dashboard access
-- Cloud deployment
+   - Installed and configured Docker Desktop.
+   - Set up WSL2 and Ubuntu.
+   - Created a Dockerfile.
+   - Built the Docker image.
+   - Created and ran the API container.
+   - Tested the API through Docker.
 
-## 11. Conclusion
+  9. # Git and GitHub
 
-Summarise how the project converts transaction data into usable management information and demonstrates practical skills in Python, analytics, visualisation and dashboard development.
+   - Installed and configured Git.
+   - Created a GitHub repository.
+   - Added a ".gitignore" file.
+   - Initialised the local repository.
+   - Added and committed project files.
+   - Connected the local project to GitHub.
+   - Pushed the project to GitHub.
+
+# Project Features
+
+- Interactive retail analytics dashboard.
+- Data cleaning and analysis.
+- Machine Learning-based sales prediction.
+- FastAPI backend.
+- HTML, CSS and JavaScript frontend.
+- Docker containerisation.
+- GitHub version control.
+
+# Project Results
+
+- Successfully analysed the retail dataset.
+- Created an interactive dashboard.
+- Trained and saved a prediction model.
+- Successfully tested the prediction API.
+- Connected the frontend with the backend.
+- Ran the API using Docker.
+- Uploaded the project to GitHub.
+
+# Limitations
+
+- Uses a prepared historical dataset.
+- Does not currently use live retail data.
+- Predictions depend on the provided input data.
+- Profit analysis requires product cost information.
+
+# Future Scope
+
+- Real-time sales data integration.
+- Sales forecasting.
+- SQL database integration.
+- Cloud deployment.
+- Automated CI/CD pipeline.
+- Customer analysis.
+
+# Conclusion
+
+This project combines data analytics, Machine Learning, web development and Docker to build a retail sales analysis and prediction system. It provides practical experience in developing and managing a complete software project.

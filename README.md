@@ -1,111 +1,193 @@
-# Retail Intelligence and Sales Performance Analytics
+## Retail Intelligence and Sales Prediction System
 
-An internship-ready retail analytics project that converts transaction data into an interactive management dashboard.
+A Python-based retail project that analyses sales data and predicts sales amounts using Machine Learning. It includes an interactive dashboard, web interface, backend API and Docker support.
 
-## Technology Stack
+# Project Objectives
 
-- Python
-- Pandas and NumPy
-- Plotly
-- Streamlit
-- Jupyter Notebook
+- Analyse retail sales data.
+- Understand sales performance.
+- Identify product and store trends.
+- Predict sales amounts.
+- Build a web-based prediction system.
+- Manage and run the application using modern development tools.
 
-## Project Objective
+# Dataset
 
-The project helps a retail manager answer five practical questions:
+- Format: CSV
+- Records: 4,000
+- Columns: 17
+- Contains transaction, product, store, region, price, discount, sales and inventory information.
 
-1. How is revenue performing over time?
-2. Which products, regions and stores contribute most?
-3. Where are inventory or audit exceptions appearing?
-4. How do promotions, channels and payment methods perform?
-5. Is the source data reliable enough for analysis?
+# Technology Stack
 
-## Industry-Level Features
+Technology               :         Purpose
+Python                   -> Main programming language
+Pandas, NumPy            -> Data processing
+Matplotlib, Plotly       -> Data visualisation
+Scikit-learn             -> Machine Learning
+Streamlit                -> Analytics dashboard
+FastAPI                  -> Backend API
+HTML, CSS, JavaScript    -> Frontend
+Docker                   -> Containerisation
+Git and GitHub           -> Version control
+VS Code                  -> Development environment
 
-- Executive KPI dashboard with previous-period comparison
-- Dynamic date, region, category, channel, store and promotion filters
-- Automatic daily, weekly or monthly trend aggregation
-- Product-category positioning and regional contribution analysis
-- Store scorecard with revenue, AOV, footfall and audit indicators
-- Quartile-based operational exception signals
-- Promotion effectiveness and discount-band analysis
-- Holiday and sales-channel comparison
-- Automated management insights
-- Data schema validation and source quality score
-- Filtered CSV and management-summary downloads
-- Modular project structure using reusable `src` modules
-- Streamlit theme and deployment-ready requirements
+# Main Features
 
-## Project Structure
+    *Data Analytics
 
-```text
-Retail_Data_Analytics_Internship_Project/
-├── .streamlit/
-│   └── config.toml
+    - Data cleaning and preprocessing.
+    - Exploratory Data Analysis (EDA).
+    - Sales KPI analysis.
+    - Revenue trend analysis.
+    - Product, region and store comparison.
+    - Promotion and sales-channel analysis.
+    - Inventory and audit insights.
+    - Data quality checking.
+    - CSV and report downloads.
+
+    *Machine Learning
+
+    - Random Forest Regressor.
+    - Data preprocessing pipeline.
+    - Model training and evaluation.
+    - Saved model: "sales_model.pkl".
+    - Sales amount prediction.
+
+    *Web Application
+
+    - FastAPI backend.
+    - "/predict" API endpoint.
+    - HTML, CSS and JavaScript frontend.
+    - Frontend connected with the prediction API.
+    - Prediction results displayed in INR.
+
+    *Docker and GitHub
+
+    - Dockerfile created.
+    - Docker image built.
+    - API container tested.
+    - Git repository created.
+    - Project uploaded to GitHub.
+
+# Project Structure
+
+Retail_Intelligence_Sales_Prediction_System/
+│
+├── api/
+│   └── main.py
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
 ├── src/
-│   ├── __init__.py
 │   ├── analytics.py
 │   └── data_processing.py
+│
+├── .streamlit/
+│   └── config.toml
+│
 ├── app.py
-├── Basic_Retail_Data_Analytics.ipynb
+├── train_model.py
+├── check_dataset.py
+├── sales_model.pkl
 ├── Retail_Dataset_Rupees_4000_Clean.csv
-├── INTERNSHIP_GUIDE.md
-├── PROJECT_ARCHITECTURE.md
-├── PROJECT_REPORT_TEMPLATE.md
+├── Dockerfile
 ├── requirements.txt
-└── run_app.bat
-```
+├── .gitignore
+├── PROJECT_ARCHITECTURE.md
+├── PROJECT_GUIDE.md
+├── PROJECT_REPORT_TEMPLATE.md
+└── PROJECT_SUMMARY.md
 
-## Installation
+# Installation
 
-Open Command Prompt or Terminal inside the project folder:
+    - Open the project folder in VS Code terminal.
 
-```bash
-python -m venv .venv
-```
+    - Create a virtual environment:
 
-Activate the environment on Windows:
+    - python -m venv .venv
 
-```bash
-.venv\Scripts\activate
-```
+    - Activate it on Windows:
 
-Activate it on macOS or Linux:
+    - .venv\Scripts\activate
 
-```bash
-source .venv/bin/activate
-```
+    - Install the required libraries:
 
-Install dependencies:
+    - pip install -r requirements.txt
 
-```bash
-pip install -r requirements.txt
-```
+# Run the Project
 
-## Run the Dashboard
+- Run the Analytics Dashboard
 
-```bash
-python -m streamlit run app.py
-```
+- streamlit run app.py
 
-Windows users can also double-click `run_app.bat` after installing the requirements.
+- Train the Machine Learning Model
 
-## Run the Notebook
+- python train_model.py
 
-```bash
-jupyter notebook
-```
+- Run the FastAPI Backend
 
-Open `Basic_Retail_Data_Analytics.ipynb` and run the cells sequentially.
+- python -m uvicorn api.main:app --reload
 
-## Recommended Project Title
+- Open the API documentation:
 
-**Retail Intelligence and Sales Performance Analytics Using Python and Streamlit**
+- http://127.0.0.1:8000/docs
 
-## Analytical Limitations
+- Run the Frontend
 
-- Sales revenue is analysed, but profit cannot be calculated without cost data.
-- Promotion comparisons are descriptive and do not establish causal impact.
-- Inventory values are transaction-level observations, not a complete stock ledger.
-- Customer-level data are unavailable, so retention and customer segmentation are outside the present scope.
-- Operational signals use statistical screening rules and should be validated by management.
+- Open another terminal:
+
+- python -m http.server 5500 --directory frontend
+
+- Open the frontend:
+
+- http://127.0.0.1:5500
+
+- Keep the FastAPI backend running while testing the frontend.
+
+# Run Using Docker
+
+- Build the Docker image:
+
+- docker build -t retail-sales-api .
+
+- Run the container:
+
+- docker run -d -p 8000:8000 --name retail-sales-container retail-sales-api
+
+- Open:
+
+http://127.0.0.1:8000/docs
+
+# Project Results
+
+- Retail data successfully processed and analysed.
+- Interactive Streamlit dashboard developed.
+- Random Forest model trained and saved.
+- FastAPI prediction endpoint tested successfully.
+- Frontend connected to the backend.
+- Docker container successfully tested.
+- Project pushed to GitHub.
+
+# Limitations
+
+- Uses a prepared historical dataset.
+- Does not currently use live retail data.
+- Profit analysis requires product cost information.
+- Prediction accuracy depends on the input data.
+
+# Future Scope
+
+- Real-time data integration.
+- SQL database integration.
+- Sales forecasting.
+- Cloud deployment.
+- Automated CI/CD pipeline.
+- Customer segmentation.
+
+# Conclusion
+
+This project combines Data Analytics, Machine Learning, Backend Development, Frontend Development and Docker to create a retail sales analysis and prediction system.

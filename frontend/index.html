@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Retail Sales Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Retail Sales Prediction</h1>
+            <p>Machine Learning Based Sales Estimation System</p>
+        </header>
+
+        <main>
+
+            <h2>Enter Sales Information</h2>
+
+            <form id="salesForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Store ID</label>
+                        <input type="text" id="store" value="S001" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Region</label>
+                        <select id="region">
+                            <option>East</option>
+                            <option>West</option>
+                            <option>North</option>
+                            <option>South</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Category</label>
+                        <input type="text" id="category" value="Electronics" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Units Sold</label>
+                        <input type="number" id="units" min="1" value="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Unit Price (₹)</label>
+                        <input type="number" id="price" min="0" value="1000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Discount (%)</label>
+                        <input type="number" id="discount" min="0" max="100" value="5" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Promotion Type</label>
+                        <input type="text" id="promotion" value="BOGO" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Payment Method</label>
+                        <select id="payment">
+                            <option>UPI</option>
+                            <option>Cash</option>
+                            <option>Card</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Sales Channel</label>
+                        <select id="channel">
+                            <option>In-Store</option>
+                            <option>Online</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Holiday</label>
+                        <select id="holiday">
+                            <option>Yes</option>
+                            <option>No</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Store Footfall</label>
+                        <input type="number" id="footfall" min="0" value="100" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Online Orders</label>
+                        <input type="number" id="orders" min="0" value="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Inventory Level</label>
+                        <input type="number" id="inventory" min="0" value="50" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Sale Date</label>
+                        <input type="date" id="saleDate" required>
+                    </div>
+
+                </div>
+
+                <button type="submit">Predict Sales</button>
+
+            </form>
+
+            <div id="result"></div>
+
+        </main>
+
+        <footer>
+            <p>Retail Sales Intelligence Project | Machine Learning</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

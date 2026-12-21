@@ -23,20 +23,20 @@
 
 # Technologies Used
 
-Technology| Purpose
-Python| Programming
-Pandas| Data cleaning
-NumPy| Numerical operations
-Plotly| Data visualization
-Streamlit| Analytics dashboard
-Scikit-learn| Machine Learning
-Random Forest| Sales prediction
-FastAPI| Backend development
-HTML| Webpage structure
-CSS| Webpage design
-JavaScript| Frontend functionality
-Docker| Containerization
-Git and GitHub| Version control
+Technology           :  Purpose
+Python              -> Programming
+Pandas              -> Data cleaning
+NumPy               -> Numerical operations
+Plotly              -> Data visualization
+Streamlit           -> Analytics dashboard
+Scikit-learn        -> Machine Learning
+Random Forest       -> Sales prediction
+FastAPI             -> Backend development
+HTML                -> Webpage structure
+CSS                 -> Webpage design
+JavaScript          -> Frontend functionality
+Docker              -> Containerization
+Git and GitHub      -> Version control
 
 # Data Analytics
 

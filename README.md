@@ -20,17 +20,17 @@ A Python-based retail project that analyses sales data and predicts sales amount
 
 # Technology Stack
 
-Technology               :         Purpose
-Python                   -> Main programming language
-Pandas, NumPy            -> Data processing
-Matplotlib, Plotly       -> Data visualisation
-Scikit-learn             -> Machine Learning
-Streamlit                -> Analytics dashboard
-FastAPI                  -> Backend API
-HTML, CSS, JavaScript    -> Frontend
-Docker                   -> Containerisation
-Git and GitHub           -> Version control
-VS Code                  -> Development environment
+    Technology               :         Purpose
+    Python                   -> Main programming language
+    Pandas, NumPy            -> Data processing
+    Matplotlib, Plotly       -> Data visualisation
+    Scikit-learn             -> Machine Learning
+    Streamlit                -> Analytics dashboard
+    FastAPI                  -> Backend API
+    HTML, CSS, JavaScript    -> Frontend
+    Docker                   -> Containerisation
+    Git and GitHub           -> Version control
+    VS Code                  -> Development environment
 
 # Main Features
 

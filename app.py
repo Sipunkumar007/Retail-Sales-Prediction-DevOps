@@ -28,7 +28,7 @@ from src.data_processing import (
 
 
 st.set_page_config(
-    page_title="Retail Intelligence Dashboard",
+    page_title="Retail Intelligence and Sales Prediction System",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -143,7 +143,7 @@ st.markdown(
 st.markdown(
     """
     <div class="dashboard-header">
-      <h1>Retail Intelligence Dashboard</h1>
+      <h1>Retail Intelligence and Sales Prediction System</h1>
       <p>Executive sales, product, store, promotion and inventory analytics</p>
     </div>
     """,
